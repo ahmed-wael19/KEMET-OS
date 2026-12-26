@@ -15,13 +15,13 @@ Benha University Hackathon 2027 · Tourist Experience Personalization · **Plann
 |---|---|
 | Understand the national vision | [Product brief](docs/PROJECT-OVERVIEW.md) · [Feature catalog](docs/FEATURES.md) |
 | See the proposed demo | [Walkthrough with numbers](docs/USER-JOURNEY.md) · [Pitch and fallback](presentation/README.md) |
-| Plan my contribution | [Roles for 3 or 4](docs/TEAM.md) · [Roadmap](docs/ROADMAP.md) · [Contribution guide](CONTRIBUTING.md) |
+| Plan my contribution | [Four-person team plan](docs/TEAM.md) · [Roadmap](docs/ROADMAP.md) · [Contribution guide](CONTRIBUTING.md) |
 | Check the engineering | [Architecture and benchmarks](docs/ARCHITECTURE.md) · [12 roles](ai-agents/AI-AGENTS.md) |
 | Design or build a component | [Design](design/README.md) · [Frontend](frontend/README.md) · [Backend](backend/README.md) |
 | Test demand and prepare for judging | [Business model](docs/BUSINESS-MODEL.md) · [Hackathon checklist](docs/HACKATHON.md) |
 
 ## First team meeting
 
-Open [issue 1](https://github.com/ahmed-wael19/KEMET-OS/issues/1), confirm roles and read the walkthrough together. Split the research, screen sketches and catalog design across issues 2–4. Record decisions in the issue that motivated them.
+Open [issue 1](https://github.com/ahmed-wael19/KEMET-OS/issues/1), confirm roles and read the walkthrough together. Research takes issue 2, experience takes issue 3 and data takes issue 4. Record decisions in the issue that motivated them.
 
 This repository contains the proposal and planning documents. There is no runnable app yet. Confirm the organizer’s rules on advance work and AI assistance before writing competition code. Keep team material private.
