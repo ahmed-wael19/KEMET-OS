@@ -9,3 +9,5 @@ Proposed stack: React, TypeScript and a progressive web app. No build is include
 - Test airplane mode after a reload, cleared storage and a first visit without cached data.
 
 [Design brief](../design/README.md) · [Data agreement](../backend/README.md)
+
+Developer 2 owns the web app and assistant dialogue. Confirm parsed inputs with the traveler. Use the [shared fixture](../backend/README.md#shared-fixture-for-issue-5) until the planner is available. Member 3 verifies offline behavior on a phone.

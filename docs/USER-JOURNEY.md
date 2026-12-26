@@ -6,7 +6,7 @@ All values below are fictional test fixtures. The return journey is included in 
 
 > “I have 90 minutes and EGP 400. I like architecture and crafts. Keep the walk under 1.2 km and get me back by 16:30.”
 
-Starting at 15:00, HORUS displays the constraints for confirmation. Two options survive the checks.
+Starting at 15:00, the assistant displays the constraints for confirmation. Two options survive the checks.
 
 | Option | Travel + visit + wait | Walking | Estimated cost | Return |
 |---|---|---:|---:|---|

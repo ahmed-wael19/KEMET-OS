@@ -4,7 +4,7 @@
 
 | Capability | What the traveler can do | Planned milestone |
 |---|---|---|
-| HORUS | Explain a changed plan in English or Arabic and confirm the interpreted request | Pilot with structured input fallback |
+| The assistant | Explain a changed plan in English or Arabic and confirm the interpreted request | Pilot with structured input fallback |
 | Traveler profile | Edit interests, walking limit, budget and return time. Clear the session on demand | Pilot. Persistent preferences require opt-in later |
 | Adaptive itineraries | Compare feasible options by walking distance, time and estimated spend | Pilot |
 | Lost Egypt | Find a relevant lesser-known local stop and see why it fits | Pilot with sample providers |

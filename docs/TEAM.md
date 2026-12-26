@@ -1,21 +1,20 @@
-# Four-person team plan
+# Four teammates · Two web and AI developers
 
-[الدليل بالمصري](../ARABIC-GUIDE.md) · [Board](https://github.com/users/ahmed-wael19/projects/2) · [Demo](../presentation/README.md)
+[الدليل بالمصري](../ARABIC-GUIDE.md) · [Board](https://github.com/users/ahmed-wael19/projects/2) · [Scenario](USER-JOURNEY.md)
 
-Roles are provisional until the four teammates confirm their skills and availability. These are work plans only. No GitHub accounts are assigned.
+**Project name and assistant name** — Both are open for a team vote. Bring one pair of suggestions each. Check pronunciation in Arabic and English. Keep the current repository URL until the team decides.
 
-| Owner | First deliverable | Prototype and demo | Issues |
+| Proposed owner | First deliverable | Prototype responsibilities | Issues |
 |---|---|---|---|
-| Ahmed Wael · technical lead | Document organizer guidance on prior work and AI tools | Integrate HORUS with the planner. Explain a rejected route and verify constraints | [#1](https://github.com/ahmed-wael19/KEMET-OS/issues/1) · [#5](https://github.com/ahmed-wael19/KEMET-OS/issues/5) |
-| Member 2 · experience | Sketch comparison, closure and no-fit states | Own interface tests, offline demo and optional motif preview | [#3](https://github.com/ahmed-wael19/KEMET-OS/issues/3) · [#6](https://github.com/ahmed-wael19/KEMET-OS/issues/6) · [#7](https://github.com/ahmed-wael19/KEMET-OS/issues/7) |
-| Member 3 · data | Prepare ten stops including two sample workshops, with sources and estimates | Check route calculations and compare the two simulated cohorts | [#4](https://github.com/ahmed-wael19/KEMET-OS/issues/4) · [#8](https://github.com/ahmed-wael19/KEMET-OS/issues/8) |
-| Member 4 · research and pitch | Gather anonymous reactions to the two routes and check provider assumptions | Verify claims, open the pitch and time two full rehearsals | [#2](https://github.com/ahmed-wael19/KEMET-OS/issues/2) · [#9](https://github.com/ahmed-wael19/KEMET-OS/issues/9) |
+| Ahmed Wael · integration and planning | Confirm event rules and agree on the API contract with Developer 2 | Route scoring, API, integration, simulation and technical explanation | [#1](https://github.com/ahmed-wael19/KEMET-OS/issues/1) · [#5](https://github.com/ahmed-wael19/KEMET-OS/issues/5) · [#8](https://github.com/ahmed-wael19/KEMET-OS/issues/8) |
+| Developer 2 · web and AI | Sketch route cards and map visitor language to editable constraints | Conversational AI, mobile web app, offline storage and optional motif matching | [#3](https://github.com/ahmed-wael19/KEMET-OS/issues/3) · [#5](https://github.com/ahmed-wael19/KEMET-OS/issues/5) · [#6](https://github.com/ahmed-wael19/KEMET-OS/issues/6) · [#7](https://github.com/ahmed-wael19/KEMET-OS/issues/7) |
+| Member 3 · data and QA | Source ten stops including two sample workshops | Check route arithmetic independently, test airplane mode and audit simulation results | [#4](https://github.com/ahmed-wael19/KEMET-OS/issues/4) · [#6](https://github.com/ahmed-wael19/KEMET-OS/issues/6) · [#8](https://github.com/ahmed-wael19/KEMET-OS/issues/8) |
+| Member 4 · research and pitch | Test the problem with travelers and a provider | Document anonymous findings, verify commercial claims, lead rehearsal and timing | [#2](https://github.com/ahmed-wael19/KEMET-OS/issues/2) · [#7](https://github.com/ahmed-wael19/KEMET-OS/issues/7) · [#9](https://github.com/ahmed-wael19/KEMET-OS/issues/9) |
 
-## Handoffs
+## How both developers work in parallel
 
-- Research shares one anonymized finding with experience and reviews the motif sources for issue 7.
-- Data gives Ahmed the expected totals for both routes in the [test scenario](USER-JOURNEY.md). Ahmed and data pair on issue 5.
-- Experience checks the revised itinerary against those totals on a phone. Everyone takes one speaking part in issue 9.
-- At each check-in, share one result, how it was verified and the next blocker.
+Agree on [one example exchange](../backend/README.md) before splitting work. Developer 2 uses a local fixture to design the experience while Ahmed implements the same response shape. Connect the two on issue 5 once the event rules permit implementation. Each developer reviews the other’s changes.
 
-If Ahmed is the only developer, he owns the core implementation after rules are confirmed. Member 2 provides sketches and device tests. Member 3 validates the planner in a spreadsheet and checks simulation outputs. Member 4 runs interviews and rehearsal. Defer automated motif matching before cutting the route-change demo.
+**Integration check** — Starting with EGP 400, both routes appear. At EGP 200, only B survives. With a 15:45 deadline neither fits. Member 3 verifies all three states. Member 4 checks whether a tester can explain why.
+
+These are proposed roles, not GitHub assignments. Confirm skills for the two non-development roles at kickoff.

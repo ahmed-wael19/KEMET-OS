@@ -6,7 +6,7 @@
 flowchart TD
     A[Traveler] --> B[React PWA]
     B <--> C[Local trip cache]
-    B --> D[HORUS request parser]
+    B --> D[Assistant request parser]
     D --> E[Constraint planner]
     F[Destination catalog] --> E
     E --> G[Ranked options and reasons]

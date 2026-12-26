@@ -1,4 +1,4 @@
-# KEMET OS · Product brief
+# Smart Tourism in Egypt · Product brief
 
 [Home](../README.md) · [Application PDF](../proposal/Proposal.pdf) · [Pilot walkthrough](USER-JOURNEY.md)
 
@@ -9,7 +9,7 @@ Can we spread visits across more places while keeping each trip relevant, afford
 
 ## Three decisions
 
-1. **Traveler** — HORUS translates a request into constraints the visitor can check. It presents a choice, explains the trade-offs and waits for approval.
+1. **Traveler** — The assistant translates a request into constraints the visitor can check. It presents a choice, explains the trade-offs and waits for approval.
 2. **Local provider** — A guide or artisan can eventually confirm availability, costs and group limits. A suggested visit never implies a reservation.
 3. **Destination manager** — Egypt Flow compares aggregate demand scenarios. It shows whether congestion moved elsewhere and whether the alternatives still fit travelers.
 
