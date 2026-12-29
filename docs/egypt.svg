@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 255" role="img" aria-label="Smart tourism in Egypt, Historic Cairo pilot">
+<rect width="1200" height="255" fill="#092c38"/>
+<circle cx="956" cy="119" r="83" fill="#ffc875"/>
+<path fill="#196164" d="M600 237V198H697V160H720Q720 120 760 101Q800 120 800 160H855V140H896V180H975V120H1020V165H1068V153H1200V255H600Z"/>
+<path fill="#0b414b" d="M650 255V223H785V185H817V99H811V91H818V65L828 33L838 65V91H845V99H839V188H918V158Q918 130 954 110Q990 130 990 158V189H1052V90H1044V81H1053V57L1064 19L1075 57V81H1084V90H1076V195H1120V162H1200V255Z"/>
+<path d="M530 214Q725 116 846 210T1168 136" fill="none" stroke="#73dfcc" stroke-width="3" stroke-dasharray="6 8"/>
+<g fill="#73dfcc"><circle cx="530" cy="214" r="7"/><circle cx="1168" cy="136" r="7"/></g>
+<g font-family="Arial,sans-serif" x="56"><text x="56" y="66" fill="#73dfcc" font-size="19" letter-spacing="4">BENHA HACKATHON  /  2027</text><text x="53" y="139" fill="#fff8e7" font-size="56" font-weight="bold">Smart tourism in Egypt</text><text x="56" y="195" fill="#ffc875" font-size="26">Historic Cairo pilot</text></g></svg>

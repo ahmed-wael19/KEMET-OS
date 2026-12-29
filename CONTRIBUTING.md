@@ -6,7 +6,7 @@
 4. Review the diff for secrets, personal information and unrelated files. Explain any AI assistance and how you checked its output.
 5. Open a pull request with a linked issue, evidence and limitations. Ask a teammate to review. Resolve feedback before merging and check the board afterward.
 
-## Private workspace
+## Access and security
 
 Only the owner manages invitations. Use individual accounts and keep tokens in a local secret store. If a key is exposed, tell the owner privately and revoke or rotate the key immediately. Removing a file alone does not invalidate a leaked secret.
 
